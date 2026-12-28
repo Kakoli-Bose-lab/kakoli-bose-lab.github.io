@@ -70,11 +70,25 @@
       if (m.photo) {
         const img = el('img');
         img.alt = m.name;
+        if (m.focus) img.style.objectPosition = m.focus + ' top';
         img.onerror = () => img.remove();
         img.src = 'images/' + m.photo;
         pic.append(img);
       }
-      card.append(pic, el('strong', m.name), el('span', m.role));
+      const text = el('div', null, 'member-text');
+      text.append(el('p', m.role, 'role'), el('h4', m.name));
+      const rows = [['Research', m.bio], ['About', m.about]].filter(r => r[1]);
+      if (rows.length) {
+        const dl = el('dl');
+        for (const [label, value] of rows) {
+          const row = el('div');
+          row.append(el('dt', label), el('dd', value));
+          dl.append(row);
+        }
+        text.append(dl);
+      }
+      if (m.motto) text.append(el('p', '\u201c' + m.motto + '\u201d', 'motto'));
+      card.append(pic, text);
       grid.append(card);
     }
     $('team').append(el('h3', heading), grid);
