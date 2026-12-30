@@ -52,30 +52,87 @@
 
   <section class="band" id="research">
     <h2>Research</h2>
-    <p class="lead">Our main subject is HtrA2, a protease that lives in mitochondria. It helps keep them healthy, but once released into the cell it cuts the proteins that hold cell death back. That makes it a promising drug target in cancer and neurodegeneration.</p>
-    <div class="topics">
+    <p class="lead">Every cell carries a programme to end its own life. Cancer cells learn to ignore it, and in neurodegeneration cells are lost that should have survived. We study the proteins that make this decision, one structure at a time.</p>
+    <div class="projects">
+
       <article>
-        <h3>How HtrA proteases switch on</h3>
-        <p>HtrA2 works as a trimer, and its PDZ domains talk to the active sites of neighbouring chains. We map these long-range signals in HtrA2 and its relatives HtrA3 and HtrA4.</p>
-        <a href="https://doi.org/10.1016/j.str.2022.06.001">Crosstalk between PDZ domains, <i>Structure</i> 2022</a>
+        <svg viewBox="0 0 520 360" role="img" aria-label="Diagram of HtrA2: three protease domains in a ring, with each PDZ domain signalling to the active site of the next chain.">
+          <defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#131a33"/></marker>
+          <g id="chain"><path d="M240 112 342 121" stroke="#1d3796" stroke-width="16"/><circle cx="240" cy="112" r="54" fill="#1d3796"/><circle cx="342" cy="121" r="29" fill="#86c5ff"/></g>
+          <g id="relay"><path d="M329 149 305 200" stroke="#ffb648" stroke-width="5" stroke-dasharray="9 6"/><circle cx="299" cy="214" r="11" fill="#ffb648"/></g></defs>
+          <use href="#chain"/><use href="#chain" transform="rotate(120 240 180)"/><use href="#chain" transform="rotate(240 240 180)"/>
+          <use href="#relay"/><use href="#relay" transform="rotate(120 240 180)"/><use href="#relay" transform="rotate(240 240 180)"/>
+          <text x="380" y="127">PDZ domain</text><text x="364" y="226">Protease</text><text x="364" y="250">domain</text><text x="16" y="262">Active site</text><path class="lead-line" d="M112 252 168 222"/>
+        </svg>
+        <div>
+          <h3>How is a cell-death enzyme switched on?</h3>
+          <p>HtrA2 protects mitochondria, but once released into the cell it helps to kill it. It works as a team of three, and its PDZ domains pass signals to the active sites of neighbouring chains. We trace those signals, and search for the partner proteins that turn the enzyme on or are cut by it, such as GRIM-19, HAX-1 and DUSP9.</p>
+          <p><strong>Why it matters.</strong> Faulty control of HtrA2 is linked to Parkinson&rsquo;s disease and cancer.</p>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.str.2022.06.001">Crosstalk between PDZ domains</a> <i>Structure</i>, 2022</li>
+            <li><a href="https://doi.org/10.1042/BCJ20200923">GRIM-19 as an activator of HtrA2</a> <i>Biochemical Journal</i>, 2021</li>
+            <li><a href="https://doi.org/10.1016/j.ijbiomac.2021.03.040">Lost control of HtrA2 and Parkinsonian features</a> <i>Int J Biol Macromol</i>, 2021</li>
+          </ul>
+        </div>
       </article>
+
       <article>
-        <h3>Partners and substrates</h3>
-        <p>We identify the proteins that HtrA2 binds, cuts or is activated by, including cFLIP, GRIM-19, HAX-1 and the phosphatase DUSP9.</p>
-        <a href="https://doi.org/10.1016/j.bbrep.2024.101682">cFLIP as a new HtrA2 substrate, 2024</a>
+        <svg viewBox="0 0 520 360" role="img" aria-label="Diagram of cell death signals: a death signal activates caspase-8, which cFLIP holds back. Mitochondria release HtrA2, which cuts cFLIP. VRK2A and Bcl-xL hold the mitochondrial route back. Caspase-8 and HtrA2 both lead to cell death.">
+          <g stroke="#131a33" stroke-width="3" fill="none"><path marker-end="url(#tip)" d="M147 58H186"/><path marker-end="url(#tip)" d="M147 302H186"/><path marker-end="url(#tip)" d="M316 72 388 134"/><path marker-end="url(#tip)" d="M316 288 388 226"/><path marker-end="url(#tip)" d="M252 278V208"/><path d="M252 154V90M236 90H268"/><path d="M76 212V270M60 270H92"/></g>
+          <g fill="#1d3796"><rect x="190" y="34" width="124" height="48" rx="10"/><rect x="190" y="278" width="124" height="48" rx="10"/></g>
+          <g fill="#86c5ff"><rect x="190" y="156" width="124" height="48" rx="10"/><rect x="6" y="148" width="138" height="62" rx="10"/></g>
+          <g fill="#fff"><rect x="6" y="34" width="138" height="48" rx="10"/><rect x="6" y="278" width="138" height="48" rx="10"/></g>
+          <circle cx="438" cy="180" r="64" fill="#ffb648"/>
+          <g text-anchor="middle"><text x="76" y="64">Death signal</text><text x="76" y="308">Mitochondria</text><text x="76" y="174">VRK2A</text><text x="76" y="198">Bcl-xL</text><text x="252" y="186">cFLIP</text><text x="252" y="64" class="on-blue">Caspase-8</text><text x="252" y="308" class="on-blue">HtrA2</text><text x="438" y="176">Cell</text><text x="438" y="200">death</text></g><text x="264" y="250">cuts</text>
+        </svg>
+        <div>
+          <h3>How does a cell choose between life and death?</h3>
+          <p>Some proteins push a cell towards death and others hold it back. We study how caspase-8 is activated, how cFLIP restrains it, and how cFLIP is in turn bound by calmodulin and cut by HtrA2. We also study how the kinase VRK2A works with Bcl-xL to keep cells alive.</p>
+          <p><strong>Why it matters.</strong> Many tumours survive because the balance has tipped towards life. Knowing which contact to break could help tip it back.</p>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.chembiol.2024.06.014">A switch for cell fate decisions</a> <i>Cell Chemical Biology</i>, 2024</li>
+            <li><a href="https://doi.org/10.1016/j.bbrep.2024.101682">cFLIP as a new HtrA2 substrate</a> <i>Biochem Biophys Rep</i>, 2024</li>
+            <li><a href="https://doi.org/10.1042/BCJ20230349">VRK2A and Bcl-xL in cancer</a> <i>Biochemical Journal</i>, 2023</li>
+          </ul>
+        </div>
       </article>
+
       <article>
-        <h3>Signals that start or stop cell death</h3>
-        <p>We study caspase-8 activation, including by the papillomavirus protein E2, and how the kinase VRK2A works with Bcl-xL to hold cell death back.</p>
-        <a href="https://doi.org/10.1042/BCJ20230349">VRK2A and Bcl-xL, <i>Biochemical Journal</i> 2023</a>
+        <svg viewBox="0 0 520 360" role="img" aria-label="Diagram of an enzyme with a small molecule bound in a pocket far from the active site, sending a signal across the protein.">
+          <circle cx="262" cy="172" r="124" fill="#1d3796"/><circle cx="358" cy="96" r="38" fill="#e4f0ff"/><circle cx="160" cy="246" r="38" fill="#e4f0ff"/>
+          <path d="M160 220 183 233V259L160 272 137 259V233z" fill="#ffb648"/>
+          <path d="M202 216 318 128" stroke="#86c5ff" stroke-width="6" stroke-dasharray="11 8" fill="none"/>
+          <text x="400" y="92">Active site</text><text x="16" y="318">Small molecule</text><text x="16" y="342">in a distant pocket</text>
+        </svg>
+        <div>
+          <h3>Can we turn structures into treatments?</h3>
+          <p>We design and test molecules that adjust the activity of HtrA2, and use the contact between calmodulin and cFLIP as a starting point for cFLIP inhibitors. A drug does not always have to block an active site: we have also described pockets elsewhere on HtrA2 and HtrA3 that could be targeted.</p>
+          <p><strong>Why it matters.</strong> Related enzymes often share similar active sites. Distant pockets differ more, which may allow more selective drugs.</p>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.bbrc.2019.07.005">A distant ligand pocket in HtrA3</a> <i>Biochem Biophys Res Commun</i>, 2019</li>
+            <li><a href="https://doi.org/10.1042/ETLS20200253">Machine learning in drug design</a> <i>Emerging Topics in Life Sciences</i>, 2021</li>
+          </ul>
+        </div>
       </article>
+
       <article>
-        <h3>Tools for protein science</h3>
-        <p>We develop purification and labelling methods, and built PDZscape, a database of 58,648 proteins that contain PDZ domains.</p>
-        <a href="https://doi.org/10.1186/s12859-018-2156-8">PDZscape, <i>BMC Bioinformatics</i> 2018</a>
+        <svg viewBox="0 0 520 360" role="img" aria-label="Diagram of pyruvate kinase M2 changing between a more active form with four units and a less active form with two units.">
+          <g fill="#1d3796"><circle cx="92" cy="118" r="42"/><circle cx="168" cy="194" r="42"/></g><g fill="#86c5ff"><circle cx="168" cy="118" r="42"/><circle cx="92" cy="194" r="42"/></g>
+          <circle cx="368" cy="156" r="42" fill="#1d3796"/><circle cx="444" cy="156" r="42" fill="#86c5ff"/>
+          <g stroke="#131a33" stroke-width="3" fill="none"><path marker-end="url(#tip)" d="M232 144H308"/><path marker-end="url(#tip)" d="M308 168H232"/></g>
+          <g text-anchor="middle"><text x="130" y="276" class="big">Four units</text><text x="130" y="304">More active,</text><text x="130" y="328">releases energy</text><text x="400" y="276" class="big">Two units</text><text x="400" y="304">Less active,</text><text x="400" y="328">supports growth</text></g>
+        </svg>
+        <div>
+          <h3>How do cancer cells rewire their metabolism?</h3>
+          <p>Many tumours rely on one form of a sugar-burning enzyme, pyruvate kinase M2. It changes shape and activity, helping cancer cells switch between making energy and making the material they need to grow. We are interested in how its structure controls that switch.</p>
+          <p><strong>Why it matters.</strong> The same flexibility that makes this enzyme an attractive drug target also makes it a difficult one.</p>
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.pbiomolbio.2026.101948">Pyruvate kinase M2 as a target in cancer</a> <i>Prog Biophys Mol Biol</i>, 2026</li>
+          </ul>
+        </div>
       </article>
     </div>
-    <p class="approach"><strong>How we work.</strong> We combine X-ray crystallography, biophysics, enzymology, cell biology and molecular simulation, so that each structure is tested against how the protein behaves.</p>
+    <p class="approach"><strong>How we work.</strong> We combine X-ray crystallography, biophysics, enzymology, cell biology and molecular simulation. We also share what we build, including <a href="https://doi.org/10.1186/s12859-018-2156-8">PDZscape</a>, a database of 58,648 proteins that contain PDZ domains.</p>
   </section>
 
   <section class="band blue" id="structures">

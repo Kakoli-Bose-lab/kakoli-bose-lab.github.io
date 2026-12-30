@@ -63,9 +63,17 @@ figcaption { font-size: 14px; text-align: center; }
 .key .k-site::before { background: var(--gold); }
 
 /* Research */
-.topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; margin-block: 44px; }
-.topics article { border-top: 2px solid var(--ink); padding-top: 18px; }
-.topics p { margin: 10px 0; }
+.projects { margin-block: 40px; border-bottom: 1px solid var(--line); }
+.projects article { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 4.5vw, 64px); align-items: center; padding-block: 40px; border-top: 1px solid var(--line); }
+.projects svg { display: block; width: 100%; height: auto; background: #e4f0ff; border-radius: 14px; }
+.projects text { font: 600 19px "Schibsted Grotesk", "Segoe UI", sans-serif; fill: var(--ink); }
+.projects .on-blue { fill: #fff; }
+.projects .big { font-size: 22px; font-weight: 700; }
+.projects .lead-line { stroke: var(--ink); stroke-width: 2; }
+.projects h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; margin-bottom: 14px; }
+.projects p { margin-bottom: 12px; }
+.projects li { padding: 3px 0; font-size: 16px; color: var(--soft); }
+.projects li a { font-weight: 600; margin-right: 6px; }
 .approach { max-width: 44em; margin: 0; }
 
 /* Structures */
@@ -146,7 +154,7 @@ footer span { margin-right: auto; }
   .top nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--blue-deep); padding: 8px max(5vw, 18px) 16px; }
   .top nav.open { display: flex; }
   .top nav a { padding: 12px 0; }
-  .topics, .books, .ways, .find { grid-template-columns: minmax(0, 1fr); }
+  .projects article, .books, .ways, .find { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
   .structures a, .pi, .members > div, #papers li, #people dl div { grid-template-columns: minmax(0, 1fr); }
