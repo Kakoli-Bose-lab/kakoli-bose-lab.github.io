@@ -77,7 +77,7 @@
       }
       const text = el('div', null, 'member-text');
       text.append(el('p', m.role, 'role'), el('h4', m.name));
-      const rows = [['Research', m.bio], ['About', m.about]].filter(r => r[1]);
+      const rows = [['Research', m.bio], ['About', m.about], ['Hobbies', m.hobbies]].filter(r => r[1]);
       if (rows.length) {
         const dl = el('dl');
         for (const [label, value] of rows) {
