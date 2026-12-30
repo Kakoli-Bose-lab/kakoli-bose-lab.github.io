@@ -9,7 +9,7 @@ A plain website with nothing to install. Double-click `index.html` to see it.
 | Logo | Save it as `images/logo.png` |
 | Dr. Bose's photo | Replace `images/Kakoli.jpg` (upright photos work best) |
 | Lab members and alumni | Edit `data/team.js` |
-| Publications | Edit `data/publications.js`, newest first |
+| Publications | New PubMed papers are added every Monday. To add one by hand, edit `data/publications.js`, newest first. To hide one, put `//` at the start of its line |
 | Other text | Edit `index.html` |
 | Colours | Edit the top of `style.css` |
 
