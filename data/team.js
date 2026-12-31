@@ -42,6 +42,13 @@ window.TEAM = [
     about: "At the bench, you\u2019ll find me scratching my head over how and why my proteins interact. Away from it, I\u2019m sketching, humming, or catching up on a brand-new hobby I didn\u2019t even know existed!"
   },
   {
+    name: "Aditi Sharma",
+    role: "Scientific Assistant",
+    photo: "aditi-portrait.jpg",
+    bio: "Cell and molecular biology.",
+    about: "Exploring the mysteries of the cell under a microscope, chasing plot twists between the pages, and binge-watching until the next episode becomes an absolute necessity, because apparently one mystery at a time is just not enough!"
+  },
+  {
     name: "Anshita Srivastava",
     role: "PhD, Junior Research Fellow (JRF)",
     photo: "anshita-portrait.jpg",
