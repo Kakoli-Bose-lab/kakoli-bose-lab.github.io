@@ -64,6 +64,13 @@ window.TEAM = [
   },
  
   {
+    name: "Priya Paranjape",
+    role: "Junior Research Fellow (JRF)",
+    photo: "priya-portrait.jpg",
+    bio: "Fascinated by molecular biology, genetics and the little things happening inside our cells that make life so interesting.",
+    about: "Curious by nature, a lifelong learner and someone who enjoys exploring new ideas. I love meaningful conversations, learning new skills and finding joy in the little things."
+  },
+  {
     name: "Saurabh Jadhav",
     role: "Lab Technician",
     photo: "Saurabh_Jadhav.jpeg",
